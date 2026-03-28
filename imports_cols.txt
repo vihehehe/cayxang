@@ -1,0 +1,11 @@
+COLUMN_NAME
+-----------
+Id
+TankId
+Quantity
+UnitPrice
+CreatedAt
+SupplierId
+TotalPrice
+
+(7 rows affected)

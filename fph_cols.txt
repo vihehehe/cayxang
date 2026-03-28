@@ -1,0 +1,9 @@
+COLUMN_NAME
+-----------
+Id
+FuelId
+OldPrice
+NewPrice
+ChangedAt
+
+(5 rows affected)

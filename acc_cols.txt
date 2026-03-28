@@ -1,0 +1,14 @@
+COLUMN_NAME
+-----------
+Id
+Name
+Description
+Category
+ImportPrice
+SellPrice
+Stock
+Unit
+IsActive
+CreatedAt
+
+(10 rows affected)

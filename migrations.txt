@@ -1,0 +1,10 @@
+MigrationId
+-----------
+20260302080918_InitCore
+20260302083856_AddShiftAndSale
+20260303023116_AddUsersAuth
+20260304015726_AddUserFullNameCreatedAt
+20260304032315_AddImportTable
+20260304034842_AddInventoryHistory
+
+(6 rows affected)
